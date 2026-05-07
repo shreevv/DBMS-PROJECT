@@ -1,0 +1,5 @@
+FlexFlow Streamlit UI style notes:
+- Professional DBMS dashboard style with clean spacing, soft background, bordered panels, and readable tables.
+- The frontend reads MySQL live data only. No CSV, JSON, SQLite, or local dummy data is used.
+- project.sql remains the backend setup file and is never executed by the app.
+- project_queries.sql is read by Reports, SQL Concepts, and Query File Explorer for safe demonstrations.
